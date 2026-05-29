@@ -2,7 +2,7 @@
 
 <img src="https://giffiles.alphacoders.com/853/85376.gif" width="200"/>
 
-# ˚₊‧ Bee ‧₊˚
+# ˚₊‧ @beera $heikh ‧₊˚
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=000000&center=true&vCenter=true&width=435&lines=learning.+building.+becoming;not+there+yet+%E2%8B%AF+but+getting+closer;python+%E2%98%85+angular+%E2%98%85+go)](https://git.io/typing-svg)
 
@@ -35,10 +35,9 @@ have a tiny bit of →        c++  kotlin  python
 
 ```python
 goals = [
-    "get comfortable with Python 🐍",
-    "build something real with Go 🩶",
-    "understand Angular properly 🌀",
-    "contribute to open source someday ✨",
+    "get comfortable with Python ",
+    "build something real ",
+    "understand properly "
 ]
 
 for g in goals:
