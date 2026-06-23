@@ -12,7 +12,7 @@
 
 <div align="center">
 
-✦ *somewhere between a beginner and someone who figures it out* ✦
+✦ *As you start to walk on the way, the way appears.* ✦
 
 </div>
 
